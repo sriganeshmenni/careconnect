@@ -1,0 +1,77 @@
+/* Do not put any CSS rules in this. Should only have SASS variables. */
+/* line 3, sass/search_service_results.scss */
+.cxs_table_cell_title {
+position: relative;
+}
+
+/* line 7, sass/search_service_results.scss */
+.cxs_table_cell_detail_title {
+display: inline-block;
+width: 100%;
+}
+
+/* line 12, sass/search_service_results.scss */
+.cxs_question_stats {
+float: right;
+}
+/* line 15, sass/search_service_results.scss */
+.cxs_question_stats .cxs_stat_box {
+display: inline-block;
+position: relative;
+padding: 0px 12px;
+}
+/* line 20, sass/search_service_results.scss */
+.cxs_question_stats .number-label, .cxs_question_stats .number-box {
+left: 0;
+text-align: center;
+}
+/* line 24, sass/search_service_results.scss */
+.cxs_question_stats .number-box {
+direction: ltr;
+}
+
+/* line 29, sass/search_service_results.scss */
+.rtl .cxs_question_stats {
+float: left !important;
+}
+
+/* line 32, sass/search_service_results.scss */
+.cxs_table_cell_question {
+width: 75%;
+}
+
+/* line 36, sass/search_service_results.scss */
+.cxs_sc_rp .main-content {
+width: 75%;
+display: inline-block;
+}
+
+/* line 40, sass/search_service_results.scss */
+.cxs_sc_rp .question_stats_box {
+width: 120px;
+float: right;
+padding-top: 20px;
+}
+/* line 45, sass/search_service_results.scss */
+.cxs_sc_rp .question_stats_box .number-box {
+direction: ltr;
+font-size: 12px;
+}
+
+/* line 51, sass/search_service_results.scss */
+.rtl .question_stats_box {
+float: left !important;
+margin-left: 0;
+}
+/* line 57, sass/search_service_results.scss */
+.rtl .question_stats_box .side-box .box:nth-child(2) {
+border-right: RGB(var(--now-color--neutral-3,218,221,226)) 1px solid !important;
+border-left: 0 !important;
+}
+
+@media (max-width: 768px) {
+/* line 66, sass/search_service_results.scss */
+.cxs_table_cell_question {
+width: 100%;
+}
+}

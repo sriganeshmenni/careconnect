@@ -1,0 +1,62 @@
+<!-- fitness_coaching.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Coaching - Care Connect</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1 class="glow">Fitness Coaching</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="smart_diet.html">Smart Diet</a></li>
+        <li><a href="fitness_coaching.html">Fitness Coaching</a></li>
+        <li><a href="health_tracking.html">Health Tracking</a></li>
+        <li><a href="heart_game.html">Heart Game</a></li>
+        <li><a href="chatbot.html">AI Chatbot</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Choose Your Workout Focus</h2>
+      <form id="fitnessForm">
+        <select id="focus">
+          <option value="cardio">Cardio</option>
+          <option value="strength">Strength</option>
+          <option value="flexibility">Flexibility</option>
+        </select>
+        <button class="neon-button" type="submit">Generate Routine</button>
+      </form>
+      <div id="routineOutput"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Care Connect Team</p>
+  </footer>
+
+  <script>
+    document.getElementById("fitnessForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const focus = document.getElementById("focus").value;
+      let output = "<h3>Recommended Routine:</h3><ul>";
+      if (focus === "cardio") {
+        output += "<li>Jumping jacks - 3 sets</li><li>Burpees - 2 sets</li><li>Running - 20 minutes</li>";
+      } else if (focus === "strength") {
+        output += "<li>Push-ups - 3 sets</li><li>Squats - 3 sets</li><li>Deadlifts - 3 sets</li>";
+      } else {
+        output += "<li>Yoga stretches - 30 mins</li><li>Pilates - 20 mins</li><li>Light mobility work</li>";
+      }
+      output += "</ul>";
+      document.getElementById("routineOutput").innerHTML = output;
+    });
+  </script>
+</body>
+</html>

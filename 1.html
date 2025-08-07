@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Care Connect - Smart Diet Planning</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/3.7.1/chart.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Smart Diet Planning</h1>
+    <p>AI-driven meal recommendations for optimal health</p>
+  </header>
+
+  <main>
+    <div class="diet-container">
+      <h2>Get Your Personalized Diet Plan</h2>
+      <button onclick="generateDietPlan()">Generate Meal Plan</button>
+      <div id="dietPlan"></div>
+    </div>
+    
+    <div class="nutritional-chart">
+      <h2>Nutrition Breakdown</h2>
+      <canvas id="nutritionChart"></canvas>
+    </div>
+
+    <div class="voice-input">
+      <h2>Voice Command Meal Suggestion</h2>
+      <button onclick="startListening()">Speak</button>
+      <p id="voiceResult">Say your meal preference...</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Care Connect Team - Healthy Living, Smart Choices.</p>
+  </footer>
+
+  <script>
+    function generateDietPlan() {
+      const mealPlans = [
+        "Breakfast: Greek yogurt with berries and honey.",
+        "Lunch: Grilled salmon with quinoa and steamed vegetables.",
+        "Dinner: Lentil soup with whole grain bread and salad."
+      ];
+      document.getElementById('dietPlan').innerHTML = mealPlans.join('<br>');
+      updateNutritionChart();
+    }
+
+    function updateNutritionChart() {
+      const ctx = document.getElementById('nutritionChart').getContext('2d');
+      new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+          labels: ['Proteins', 'Carbs', 'Fats', 'Vitamins'],
+          datasets: [{
+            data: [40, 35, 15, 10],
+            backgroundColor: ['#ff6384', '#36a2eb', '#ffce56', '#4bc0c0']
+          }]
+        }
+      });
+    }
+
+    function startListening() {
+      const recognition = new (window.SpeechRecognition || window.webkitSpeechRecognition)();
+      recognition.onstart = function() {
+        document.getElementById('voiceResult').innerText = "Listening...";
+      };
+      recognition.onresult = function(event) {
+        const voiceInput = event.results[0][0].transcript;
+        document.getElementById('voiceResult').innerText = "You said: " + voiceInput;
+        generateDietPlan();
+      };
+      recognition.start();
+    }
+  </script>
+</body>
+</html>

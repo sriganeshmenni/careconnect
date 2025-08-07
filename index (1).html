@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Care Connect - Futuristic</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Care Connect</h1>
+    <p>Your AI-Powered Health and Management Assistant</p>
+  </header>
+
+  <main>
+    <div class="feature-grid">
+      <div class="feature-card" onclick="openPersonalAssistant()">
+        <h2>AI Personal Assistant</h2>
+        <p>Schedule, remind, and optimize your day.</p>
+      </div>
+      <div class="feature-card" onclick="navigateTo('dietPlanning.html')">
+        <h2>Smart Diet Planning</h2>
+        <p>AI-based meal suggestions for a healthier you.</p>
+      </div>
+      <div class="feature-card" onclick="navigateTo('fitnessIntegration.html')">
+        <h2>Fitness Gamification</h2>
+        <p>Earn badges and maintain streaks to stay fit.</p>
+      </div>
+      <div class="feature-card" onclick="navigateTo('healthMonitoring.html')">
+        <h2>AR Health Monitoring</h2>
+        <p>Track vitals, sync wearables, and get insights.</p>
+      </div>
+    </div>
+
+    <!-- AI Chatbot Assistant -->
+    <div id="assistantModal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closePersonalAssistant()">&times;</span>
+        <h2>Virtual Health Assistant</h2>
+        <p>Ask anything about your health & fitness</p>
+        <input type="text" id="userInput" placeholder="Ask me..." onkeypress="handleEnter(event)">
+        <button onclick="handleAssistantQuery()">Ask</button>
+        <div id="assistantResponse"></div>
+        <button onclick="startVoiceRecognition()">🎤 Voice Command</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Care Connect Team. Built with ❤️ for a healthier future.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

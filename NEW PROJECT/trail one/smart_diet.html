@@ -1,0 +1,58 @@
+<!-- smart_diet.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Diet - Care Connect</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1 class="glow">Smart Diet</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="smart_diet.html">Smart Diet</a></li>
+        <li><a href="fitness_coaching.html">Fitness Coaching</a></li>
+        <li><a href="health_tracking.html">Health Tracking</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Generate Your Personalized Diet Plan</h2>
+      <form id="dietForm">
+        <input type="text" id="age" placeholder="Age" required>
+        <input type="text" id="goal" placeholder="Fitness Goal (e.g., muscle, weight loss)" required>
+        <button class="neon-button" type="submit">Get Diet Plan</button>
+      </form>
+      <div id="dietOutput"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Care Connect Team</p>
+  </footer>
+
+  <script>
+    document.getElementById("dietForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const age = document.getElementById("age").value;
+      const goal = document.getElementById("goal").value.toLowerCase();
+      let output = "<h3>Your Smart Diet Plan:</h3><ul>";
+      if (goal.includes("muscle")) {
+        output += "<li>High protein meals</li><li>Frequent small meals</li><li>Protein shakes post workout</li>";
+      } else if (goal.includes("weight")) {
+        output += "<li>Low carb meals</li><li>High fiber vegetables</li><li>Hydration focus</li>";
+      } else {
+        output += "<li>Balanced meals with fruits, grains, and greens</li>";
+      }
+      output += "</ul>";
+      document.getElementById("dietOutput").innerHTML = output;
+    });
+  </script>
+</body>
+</html>

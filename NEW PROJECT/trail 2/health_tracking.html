@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health Tracking</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1 class="glow">Health Tracking</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="smart_diet.html">Smart Diet</a></li>
+        <li><a href="fitness_coaching.html">Fitness Coaching</a></li>
+        <li><a href="health_tracking.html">Health Tracking</a></li>
+        <li><a href="heart_game.html">Heart Game</a></li>
+        <li><a href="chatbot.html">AI Chatbot</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Real-Time Health Metrics</h2>
+      <button onclick="trackHealthMetrics()">Check Vitals</button>
+      <div id="healthData"></div>
+      <h2>Track Your Health Progress</h2>
+      <canvas id="healthChart" width="150" height="100"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>Project by <strong>Connectors Alliance</strong></p>
+  </footer>
+  <script>
+    const ctx = document.getElementById('healthChart').getContext('2d');
+    const chart = new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: ['Day 1', 'Day 2', 'Day 3', 'Day 4', 'Day 5'],
+        datasets: [{
+          label: 'Heart Rate (bpm)',
+          data: [80, 78, 82, 76, 75],
+          borderColor: '#00fff7',
+          backgroundColor: 'rgba(0, 255, 247, 0.2)',
+          tension: 0.3
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { display: true },
+          title: {
+            display: true,
+            text: 'Weekly Health Monitoring'
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
+a

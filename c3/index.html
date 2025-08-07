@@ -1,0 +1,91 @@
+<!-- Save this file as index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Care Connect - Futuristic Health Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="background-animation"></div>
+
+    <header>
+        <h1 class="glowing-text">Care Connect</h1>
+        <p class="sub-text">Your AI-powered Health & Fitness Assistant</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">🏠 Home</a></li>
+                <li><a href="smart_diet.html">🥗 Smart Diet</a></li>
+                <li><a href="fitness_coaching.html">🏋️ Fitness Coaching</a></li>
+                <li><a href="health_tracking.html">📊 Health Tracking</a></li>
+                <li><a href="chatbot.html">🤖 AI Chatbot</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <h2>Unlock Your Health Potential</h2>
+            <button class="neon-button" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+            <button class="neon-button" onclick="startVoiceAssistant()">Voice Assistant</button>
+            <button class="neon-button" onclick="openChatbot()">AI Chatbot</button>
+        </section>
+
+        <!-- Animated Cards Section -->
+        <section class="feature-section">
+            <div class="feature-card" onclick="navigateTo('smart_diet.html')">
+                <h3>🥗 Smart Diet</h3>
+                <p>Get personalized diet plans powered by AI.</p>
+            </div>
+
+            <div class="feature-card" onclick="navigateTo('fitness_coaching.html')">
+                <h3>🏋️ Fitness Coaching</h3>
+                <p>Workout routines designed just for you.</p>
+            </div>
+
+            <div class="feature-card" onclick="navigateTo('health_tracking.html')">
+                <h3>📊 Health Tracking</h3>
+                <p>Track your fitness journey in real time.</p>
+            </div>
+        </section>
+
+        <!-- Live Health Data -->
+        <section class="data-visualization">
+            <h2>Live Health Data</h2>
+            <canvas id="healthChart"></canvas>
+        </section>
+
+        <!-- AI Health Tips -->
+        <section class="ai-health-tips">
+            <h2>💡 AI Health Tips</h2>
+            <div id="health-tips">
+                <p>Loading AI-powered tips...</p>
+            </div>
+            <button onclick="generateHealthTip()">Get a Health Tip</button>
+        </section>
+
+        <!-- Heart Health Game -->
+        <section class="heart-game">
+            <h2>❤️ Heart Health Game</h2>
+            <canvas id="heartGameCanvas"></canvas>
+            <button onclick="startHeartGame()">Start Game</button>
+            <p>Click the heart to keep it jumping!</p>
+        </section>
+
+        <!-- Smooth Scroll Section -->
+        <section class="scroll-animation">
+            <h2>🔄 Smooth Scrolling Demo</h2>
+            <p>Experience futuristic scrolling effects.</p>
+            <button onclick="scrollToSection('footer')">Scroll Down</button>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>&copy; 2025 Care Connect Team - Healthier Future with AI.</p>
+        <p>Project by <strong>Connectors Alliance</strong></p>
+    </footer>
+</body>
+</html>

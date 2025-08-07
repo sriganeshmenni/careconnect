@@ -1,0 +1,104 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+header {
+  background-color: rgba(0,0,0,0.6);
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 0 10px #00f9ff;
+}
+
+h1.glow {
+  font-size: 3rem;
+  text-shadow: 0 0 10px #0ff, 0 0 20px #0ff;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { text-shadow: 0 0 10px #0ff; }
+  50% { text-shadow: 0 0 30px #0ff; }
+  100% { text-shadow: 0 0 10px #0ff; }
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav li {
+  margin: 0 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #00f9ff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: white;
+  text-shadow: 0 0 10px #0ff;
+}
+
+.hero {
+  padding: 60px 20px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  margin: 20px;
+  border-radius: 15px;
+  animation: slideIn 1s ease-in-out;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.neon-button {
+  padding: 12px 24px;
+  margin: 10px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #00f9ff;
+  color: #000;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00f9ff, 0 0 20px #00f9ff;
+  transition: transform 0.3s;
+}
+
+.neon-button:hover {
+  transform: scale(1.1);
+  background-color: #0ff;
+  color: #111;
+}
+
+footer {
+  padding: 20px;
+  text-align: center;
+  background: rgba(0,0,0,0.7);
+  font-size: 0.9rem;
+  margin-top: 40px;
+  box-shadow: 0 0 10px #00f9ff;
+}
+
+@media (max-width: 600px) {
+  h1.glow {
+    font-size: 2rem;
+  }
+  .neon-button {
+    width: 80%;
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,183 @@
+/* Save this file as styles.css */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: url('background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* Glowing Header */
+header {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.8);
+  box-shadow: 0px 4px 8px rgba(0, 255, 150, 0.5);
+}
+
+.glowing-text {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #00ff99;
+  text-shadow: 0 0 10px #00ff99, 0 0 20px #00ff99;
+}
+
+/* Navigation Bar */
+nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 15px;
+}
+
+nav ul li a {
+  color: #00ff99;
+  text-decoration: none;
+  font-size: 18px;
+  transition: 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  animation: fadeIn 2s ease-in-out;
+}
+
+.hero h2 {
+  font-size: 2.2rem;
+  animation: glow 2s infinite alternate;
+}
+
+.neon-button {
+  padding: 12px 24px;
+  border: none;
+  background: #00ff99;
+  color: black;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.neon-button:hover {
+  background: #ff00ff;
+  box-shadow: 0 0 20px #ff00ff;
+}
+
+/* Feature Cards */
+.feature-section {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 50px 20px;
+}
+
+.feature-card {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  width: 250px;
+  cursor: pointer;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #00ff99;
+}
+
+/* AI Health Tips */
+.ai-health-tips {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+#health-tips {
+  background: rgba(0, 0, 0, 0.8);
+  padding: 15px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* Live Data Chart */
+.data-visualization {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* Heart Health Game */
+.heart-game {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+#heartGameCanvas {
+  background: black;
+  border-radius: 8px;
+  box-shadow: 0 0 20px #ff0000;
+}
+
+/* Scroll Animation */
+.scroll-animation {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.8);
+  margin-top: 50px;
+  box-shadow: 0px -4px 8px rgba(0, 255, 150, 0.5);
+}
+
+/* Animations */
+@keyframes glow {
+  from {
+      text-shadow: 0 0 10px #00ff99, 0 0 20px #00ff99;
+  }
+  to {
+      text-shadow: 0 0 20px #ff00ff, 0 0 30px #ff00ff;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+      transform: translateY(-20px);
+  }
+  to {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+  .feature-section {
+      flex-direction: column;
+      align-items: center;
+  }
+
+  .hero {
+      padding: 50px 10px;
+  }
+
+  .glowing-text {
+      font-size: 2rem;
+  }
+}
